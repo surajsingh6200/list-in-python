@@ -1,0 +1,6 @@
+customer_id,customer_unique_id,customer_city,customer_state
+cust_001,unique_001,mumbai,MH
+cust_002,unique_002,delhi,DL
+cust_003,unique_001,mumbai,MH
+cust_004,unique_003,bengaluru,KA
+cust_005,unique_004,chennai,TN
